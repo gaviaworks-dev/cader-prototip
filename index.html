@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ÇADER Prototip</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="cader-site/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#F5F8FB;--ink:#24272E;--muted:#737883;--line:#E4E8EE;--blue:#00ADEF;--blue-d:#0087BD;--red:#B01016;--red-d:#8A0C11;--white:#fff}
+  *{box-sizing:border-box;margin:0}
+  html,body{height:100%}
+  body{font-family:Manrope,system-ui,sans-serif;background:var(--bg);color:var(--ink);display:grid;place-items:center;padding:24px}
+  main{width:100%;max-width:440px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:40px 32px;text-align:center;border-top:4px solid var(--blue);position:relative}
+  main::before{content:"";position:absolute;top:-4px;right:0;width:50%;height:4px;background:var(--red);border-top-right-radius:16px}
+  img{width:140px;height:140px;display:block;margin:0 auto 20px}
+  h1{font-size:22px;font-weight:800;letter-spacing:-.01em}
+  p{color:var(--muted);font-size:14px;margin-top:6px}
+  nav{display:grid;gap:12px;margin-top:28px}
+  a{display:block;padding:14px 20px;border-radius:10px;font-weight:700;font-size:15px;text-decoration:none;color:var(--white);transition:background .15s}
+  .site{background:var(--blue)} .site:hover{background:var(--blue-d)}
+  .panel{background:var(--red)} .panel:hover{background:var(--red-d)}
+  a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <img src="cader-site/assets/logo.png" alt="ÇADER logosu">
+  <h1>ÇADER Prototip</h1>
+  <p>Çaykara ve Dernekpazarı Kültür Yardımlaşma Derneği</p>
+  <nav>
+    <a class="site" href="cader-site/">Siteyi aç</a>
+    <a class="panel" href="cader-panel/">Paneli aç</a>
+  </nav>
+</main>
+</body>
+</html>
